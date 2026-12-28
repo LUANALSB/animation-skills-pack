@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04050a"/>
+      <stop offset="0.5" stop-color="#0d1020"/>
+      <stop offset="1" stop-color="#1c0f33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#905BFF"/>
+      <stop offset="0.55" stop-color="#2E7CFF"/>
+      <stop offset="1" stop-color="#18D6C2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2E7CFF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#2E7CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1060" cy="300" r="380" fill="url(#glow)"/>
+  <circle cx="80" cy="610" r="230" fill="#905BFF" opacity="0.10"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 160 H1280 M0 320 H1280 M0 480 H1280 M320 0 V640 M640 0 V640 M960 0 V640"/>
+  </g>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <rect x="90" y="82" width="86" height="12" rx="6" fill="url(#accent)"/>
+    <text x="90" y="148" font-size="29" font-weight="700" letter-spacing="7" fill="#18D6C2">SKILLS DE AGENTE · KOVANTU DIGITAL</text>
+    <text x="86" y="268" font-size="118" font-weight="900" fill="#F5F6F7">Animation</text>
+    <text x="86" y="386" font-size="118" font-weight="900" fill="url(#accent)">Skills Pack</text>
+    <text x="92" y="472" font-size="37" font-weight="600" fill="#E8EBF0">37 estilos de animação como skills de agente de IA.</text>
+    <text x="92" y="532" font-size="28" fill="#9AA3B2">29 video-motion em código + 8 loops 2D. Escolhe o estilo, sai o filme.</text>
+  </g>
+  <g transform="translate(940,170)">
+    <rect x="0" y="0" width="250" height="300" rx="26" fill="#0d1020" fill-opacity="0.6" stroke="url(#accent)" stroke-width="8"/>
+    <path d="M92 92 L92 208 L196 150 Z" fill="url(#accent)"/>
+    <g fill="#F5F6F7">
+      <rect x="26" y="26" width="34" height="18" rx="5"/><rect x="26" y="76" width="34" height="18" rx="5"/>
+      <rect x="26" y="126" width="34" height="18" rx="5"/><rect x="26" y="176" width="34" height="18" rx="5"/>
+      <rect x="26" y="226" width="34" height="18" rx="5"/>
+      <rect x="190" y="26" width="34" height="18" rx="5"/><rect x="190" y="76" width="34" height="18" rx="5"/>
+      <rect x="190" y="126" width="34" height="18" rx="5"/><rect x="190" y="176" width="34" height="18" rx="5"/>
+      <rect x="190" y="226" width="34" height="18" rx="5"/>
+    </g>
+  </g>
+</svg>

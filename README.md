@@ -1,3 +1,5 @@
+![Animation Skills Pack](assets/capa.svg)
+
 # Animation Skills Pack
 
 ### 37 animation styles as AI agent skills — pick a style by name or number, get an animated film.
