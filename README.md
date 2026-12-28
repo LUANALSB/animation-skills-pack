@@ -18,7 +18,7 @@ This pack bundles two collections of animation style skills for AI agents
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/luanalouisesebastiana-cpu/animation-skills-pack.git
+   git clone https://github.com/LUANALSB/animation-skills-pack.git
    ```
 2. Copy the skill folder(s) you want from `skills/` into your agent's skills
    directory (for example `~/.claude/skills/` or your agent's custom-skills
