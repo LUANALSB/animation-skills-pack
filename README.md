@@ -1,4 +1,4 @@
-![Animation Skills Pack](assets/capa.webp)
+![Animation Skills Pack](assets/capa.png)
 
 # Animation Skills Pack
 
